@@ -1,0 +1,21 @@
+# secrets / runtime config
+nebius/job.env
+*.env
+.env
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# training artifacts / data / models
+outputs/
+data/
+pretrained_models/
+*.pt
+*.wav
+*.parquet
+
+# os
+.DS_Store
